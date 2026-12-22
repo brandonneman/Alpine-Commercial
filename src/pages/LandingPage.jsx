@@ -1,5 +1,4 @@
 import React, { useEffect, useRef, useState, useCallback } from 'react';
-import { Link } from 'react-router-dom';
 import '../styles/landing.css';
 
 function LandingPage() {
@@ -113,7 +112,6 @@ function LandingPage() {
           <a href="#work">Work</a>
           <a href="#about">About</a>
           <a href="#contact">Contact</a>
-          <Link to="/login">Sign In</Link>
         </div>
       </nav>
 
@@ -710,7 +708,6 @@ function LandingPage() {
             <div className="founder-bio">Alpine Commercial is the extension of that experience {'\u2014'} a small, deliberate firm built for clients who want their broker in the deal, not managing it from a distance. Every engagement is handled personally. That is not a marketing line. It is how the firm operates.</div>
             <div className="founder-meta">
               <div className="founder-meta-item"><span className="founder-meta-label">Education</span><span className="founder-meta-val">Georgetown University {'\u2014'} B.S. Business Administration, 2018</span></div>
-              <div className="founder-meta-item"><span className="founder-meta-label">License</span><span className="founder-meta-val">CA DRE Broker, California</span></div>
               <div className="founder-meta-item"><span className="founder-meta-label">Contact</span><span className="founder-meta-val"><a href="mailto:brandon@alpinecommercial.ai">brandon@alpinecommercial.ai</a></span></div>
             </div>
           </div>
